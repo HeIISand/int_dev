@@ -79,7 +79,7 @@ curl http://localhost:8080/assignments/HW-1/reports
 
 **Всё, что было взято у ИИ, проверялось и редактировалось.**
 * **Работа с HTTP и JSON:** ИИ помог разобраться с библиотеками `cpp-httplib` (`httplib.h`) и `nlohmann/json` (`json.hpp`).
-* **Docker и Postman:** ИИ участвовал в написании `Dockerfile`, `docker-compose.yml` и `postman_collection.json`.
+* **Docker и Postman:** ИИ участвовал в написании `Dockerfile`, `docker-compose.yml`. А также консультировал по Postman.
 * **Красивый README:** ИИ помог оформить текст в формате md.
 * **HTML-страничка с визуализацией отчета**
 * **Вопросы по языку С++ и другим инструментам из проекта.**
