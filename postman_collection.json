@@ -1,0 +1,90 @@
+{
+	"info": {
+		"_postman_id": "4c8a91e2-6b14-4d23-9e10-8a72f109b311",
+		"name": "int_dev",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Submit file",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "student",
+							"value": "Ivan",
+							"type": "text"
+						},
+						{
+							"key": "assignment",
+							"value": "HW-1",
+							"type": "text"
+						},
+						{
+							"key": "file",
+							"type": "file",
+							"src": []
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:8080/submissions",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"submissions"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get reports",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/assignments/HW-1/reports",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"assignments",
+						"HW-1",
+						"reports"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "View reports HTML",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/assignments/HW-1/view",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"assignments",
+						"HW-1",
+						"view"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

@@ -1,0 +1,37 @@
+services:
+  file-storing-service:
+    build: ./file-storing-service
+    container_name: int_dev_store
+    volumes:
+      - store_data:/app/data
+    networks:
+      - int_dev_net
+
+  build-service:
+    build: ./build-service
+    container_name: int_dev_build
+    volumes:
+      - build_data:/app/data
+    depends_on:
+      - file-storing-service
+    networks:
+      - int_dev_net
+
+  api-gateway:
+    build: ./api-gateway
+    container_name: int_dev_gateway
+    ports:
+      - "8080:8080"
+    depends_on:
+      - file-storing-service
+      - build-service
+    networks:
+      - int_dev_net
+
+networks:
+  int_dev_net:
+    driver: bridge
+
+volumes:
+  store_data:
+  build_data:
